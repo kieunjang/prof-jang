@@ -1,0 +1,23 @@
+{% comment %}
+  One publication. Usage: {% include academic/pub-row.html pub=post %}  (add full=true to show the citation)
+  Uses the normal Academic Pages fields plus optional  doi:
+{% endcomment %}
+{% include base_path %}
+{% assign pub = include.pub %}
+{% assign cat = site.publication_category[pub.category] %}
+<li class="a-pub" data-type="{{ pub.category | default: 'other' }}">
+  <span class="yr">{{ pub.date | date: "%Y" }}</span>
+  <div>
+    <a class="ttl" href="{{ base_path }}{{ pub.url }}">{{ pub.title }}</a>
+    {% if pub.venue %}<span class="venue">{{ pub.venue }}</span>{% endif %}
+    {% if include.full and pub.citation %}<p class="cite">{{ pub.citation }}</p>{% endif %}
+    <div class="meta">
+      {% if cat %}<span class="a-tag">{{ cat.title }}</span>{% endif %}
+      {% if pub.paperurl %}<a href="{{ pub.paperurl }}">PDF</a>{% endif %}
+      {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
+      {% if pub.link %}<a href="{{ pub.link }}">Link</a>{% endif %}
+      {% if pub.slidesurl %}<a href="{{ pub.slidesurl }}">Slides</a>{% endif %}
+      {% if pub.bibtexurl %}<a href="{{ pub.bibtexurl }}">BibTeX</a>{% endif %}
+    </div>
+  </div>
+</li>

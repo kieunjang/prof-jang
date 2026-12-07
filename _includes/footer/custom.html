@@ -1,0 +1,19 @@
+<!-- start custom footer snippets -->
+
+<!-- Support for MathJax -->
+<script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
+
+<!-- Open links to other websites, files (PDFs etc.) and email in a new tab -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      var href = a.getAttribute('href');
+      if (!href || href.charAt(0) === '#') return;
+      var external = a.hostname && a.hostname !== location.hostname;
+      var file = /\.(pdf|docx?|pptx?|bib|zip)$/i.test(a.pathname || '');
+      if (external || file) { a.target = '_blank'; a.rel = 'noopener'; }
+    });
+  });
+</script>
+
+<!-- end custom footer snippets -->

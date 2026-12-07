@@ -1,0 +1,26 @@
+{% comment %}
+  Publications from _data/publications.yml (year column + entry).
+  include.selected = true -> only items marked  selected: true , in one list.
+{% endcomment %}
+{% include base_path %}
+{% if include.selected %}
+<ul class="cv-list">
+  {% for section in site.data.publications %}{% for item in section.items %}{% if item.selected %}
+  <li><span class="cv-year">{{ item.year }}</span><span class="cv-text">{% if item.image %}<img class="cv-cover" src="{{ item.image | prepend: '/images/' | prepend: base_path }}" alt="{{ item.image_alt | default: 'Cover image' }}" loading="lazy">{% endif %}<span class="cv-body">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></span></li>
+  {% endif %}{% endfor %}{% endfor %}
+</ul>
+{% else %}
+{% for section in site.data.publications %}
+<h3>{{ section.heading }}</h3>
+<ul class="cv-list">
+  {% for item in section.items %}
+  <li>
+    <span class="cv-year">{{ item.year }}</span>
+    <span class="cv-text">{% if item.image %}<img class="cv-cover" src="{{ item.image | prepend: '/images/' | prepend: base_path }}" alt="{{ item.image_alt | default: 'Cover image' }}" loading="lazy">{% endif %}<span class="cv-body">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+      {% if item.also %}<ul class="cv-also">{% for x in item.also %}<li>{{ x | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ul>{% endif %}</span>
+    </span>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endif %}

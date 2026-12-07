@@ -1,0 +1,11 @@
+---
+layout: minimal
+title: "Recent Talks"
+permalink: /talks/
+---
+{% comment %} The list comes from _data/talks.yml {% endcomment %}
+<ul class="cv-list">
+  {% for talk in site.data.talks %}
+  <li><span class="cv-year">{{ talk.year }}</span><span class="cv-text">{{ talk.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+  {% endfor %}
+</ul>

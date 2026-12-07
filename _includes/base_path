@@ -1,0 +1,1 @@
+{% comment %} Relative to the site root, so links keep working if the account or address changes. {% endcomment %}{% assign base_path = site.baseurl %}

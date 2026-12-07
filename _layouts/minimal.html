@@ -1,0 +1,71 @@
+---
+layout: compress
+---
+{% comment %}
+  Page shell in the style of the classic "Minimal" academic site:
+  a fixed left column (name, photo, position, links, contact) and one column
+  of content. Used by the home page, Publications, Recent Talks and Teaching.
+    _config.yml (author:)   -> name, photo, position (bio), links, email_text
+    page front matter        -> title (heading), selected_publications: true
+                                (home page: adds the "Selected Publications" list)
+{% endcomment %}
+{% include base_path %}
+{% assign author = site.author %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+  <body class="mp-body">
+    <div class="mp">
+
+      <header class="mp-side">
+        <h1><a href="{{ base_path }}/">{{ author.name }}</a></h1>
+        {% if author.avatar %}
+        <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Photo of {{ author.name }}">
+        {% endif %}
+
+        {% if author.bio %}<p>{{ author.bio | replace: ", ", ",<br>" }}</p>{% endif %}
+
+        <p class="mp-links">
+          {% if author.googlescholar %}<a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i>Google Scholar</a><br>{% endif %}
+          {% if author.orcid %}<a href="{{ author.orcid }}"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i>ORCID</a><br>{% endif %}
+          {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}/"><i class="fab fa-linkedin fa-fw" aria-hidden="true"></i>LinkedIn</a>{% endif %}
+        </p>
+
+        {% if author.email_text %}
+        <p class="mp-contact"><strong><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>Contact:</strong><br><span>{{ author.email_text | replace: ")", ")<wbr>" }}</span></p>
+        {% endif %}
+      </header>
+
+      <main class="mp-main">
+          <nav class="mp-nav" aria-label="Pages">
+            <a href="{{ base_path }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>About</a>
+            <a href="{{ base_path }}/publications/"{% if page.url == "/publications/" %} aria-current="page"{% endif %}>Publications</a>
+            {% if site.data.talks.size > 0 %}<a href="{{ base_path }}/talks/"{% if page.url == "/talks/" %} aria-current="page"{% endif %}>Recent Talks</a>{% endif %}
+            <a href="{{ base_path }}/teaching/"{% if page.url == "/teaching/" %} aria-current="page"{% endif %}>Teaching</a>
+          </nav>
+
+        <section>
+          <h2>{{ page.title }}</h2>
+          {{ content }}
+        </section>
+
+        {% if page.selected_publications and site.data.publications.size > 0 %}
+        <section id="publications">
+          <h2>Selected Publications</h2>
+          {% include academic/cv-publications.html selected=true %}
+          <p class="mp-more"><a href="{{ base_path }}/publications/">More publications &rarr;</a></p>
+        </section>
+        {% endif %}
+
+        <footer class="mp-foot">
+          <small>&copy; {{ site.time | date: "%Y" }} {{ author.name }}. Hosted on GitHub Pages. Built with <a href="https://academicpages.github.io/">Academic Pages</a>.</small>
+        </footer>
+      </main>
+    </div>
+    {% include analytics.html %}
+    {% include footer/custom.html %}
+  </body>
+</html>

@@ -1,0 +1,115 @@
+# Publications shown on the home page (and on /publications/).
+# Each section has a heading and a list of items. Each item has:
+#   year:  a year or "Forthcoming"
+#   text:  the entry; <i>...</i> = italics; <https://...> = a clickable link;
+#          [text](https://...) = a link on some words
+#   also:  optional extra lines shown underneath (translations, reprints)
+#   image: a cover picture in /images/ shown beside the entry (optional)
+#   selected: true  -> also listed under "Selected Publications" on the home page
+# Copy an item (the lines starting with "- year:") to add a new one.
+
+- heading: "I. Monograph"
+  items:
+    - year: "2026"
+      selected: true
+      text: >-
+        [<i>Contesting Labeled Identities: The Sociology of Gentilics in Biblical and Northwest Semitic Literature</i>](https://www.mohrsiebeck.com/en/book/contesting-labeled-identities-9783161626722/). Forschungen zum Alten Testament 2/180. Tübingen: Mohr Siebeck, 2026.
+      image: book-contesting-labeled-identities.jpg   # cover image in /images/
+      image_alt: "Cover of Contesting Labeled Identities by Ki-Eun Jang (Mohr Siebeck)"
+
+- heading: "II. Edited Journal Issue"
+  items:
+    - year: "2025"
+      image: jes-60-4-cover.jpg
+      image_alt: "Cover of Journal of Ecumenical Studies, vol. 60, no. 4 (Fall 2025)"
+      text: >-
+        <a href="https://muse.jhu.edu/issue/56107">Catastrophe, Recovery, and Asian/Asian Diasporic Religion and Theology</a>. Special Collection in <i>Journal of Ecumenical Studies</i>, vol. 60, no. 4 (2025). Co-edited and co-authored introduction with Minjung Noh.
+
+- heading: "III. Journal Articles and Book Chapters"
+  items:
+    - year: "2026"
+      text: >-
+        “From Alien in English Law to Alien in English Bibles: When Legal Metaphors Read the Bible’s Migrants.” <i>The Bible Today</i>, vol. 64, no. 6 (2026): 301–8.
+    - year: "2026"
+      text: >-
+        “The Migration of Racial Discourses in Biblical Interpretation: From Europe to the Korean Peninsula in the Long Nineteenth Century.” Pages 257–75. Edited by Muhammad Shafiq, Thomas Donlin-Smith, and S. Beena Butool. <i>Race and Racism in the Sacred Texts and Human Contexts</i>. Cambridge, UK: Ethics Press, 2026.
+    - year: "2026"
+      text: >-
+        <a href="https://journal.equinoxpub.com/TIBS/article/view/36442">“The Philistine David, Contested Friendship, and the Politics of Solidarity: A Decolonial Reading of 1 Samuel 27–30.”</a> Edited by Mahri Leonard-Fleckman and Rachelle Gilmore. <i>Themes and Issues in Biblical Studies: Samuel</i>. Sheffield: Equinox. Online early access chapter publication date: Feb 12, 2026.
+    - year: "2026"
+      text: >-
+        “Bodily Disasters and the Crisis of Body Politics in the Hebrew Bible.” <i>Concilium: International Journal for Theology</i>, no. 3, special issue, <a href="https://concilium-vatican2.org/issues/2026-3/">Theologies of Body: Drawing Cartographies</a> (2026): 35–44.
+      also:
+        - >-
+          Spanish edition published as “Desastres corporals y la crisis de la política corporal en la Biblia hebrea.” <i>Concilium: Revista internacional de Teología</i>, no. 416 (2026): 37–49.
+        - >-
+          German edition published as “Körperliche Katastrophen und die Krise der Körperpolitik in der hebräischen Bibel.” <i>Concilium: Internationale Zeitschrift für Theologie</i>, vol. 62, no. 3 (2026): 233–40. <https://doi.org/10.5771/0588-9804-2026-3-233>
+        - >-
+          Italian edition published as “Catastrofi fisiche e crisi della politica del corpo nella Bibbia ebraica.” <i>Concilium: rivista internazionale di teologia</i>, no. 3 (2026): 42–52.
+    - year: "2026"
+      selected: true
+      text: >-
+        “The Buried Abimelech Tradition in Judges 10:1: A Case of Literary Doubling.” <i>Vetus Testamentum</i> vol. 76, no. 2 (2026): 193–216. Online publication date: Apr 30, 2025. <https://doi.org/10.1163/15685330-bja10203>.
+    - year: "2025"
+      selected: true
+      text: >-
+        “The 1923 Kanto Massacre, the Gibeonites in 2 Samuel 21, and Reinscribing Homo Sacer through a Hermeneutics of Mnemonic Solidarity.” <i>Journal of Ecumenical Studies</i>, vol. 60, no. 4 (2025): 518–36. <https://doi.org/10.1353/ecu.2025.a977898>
+    - year: "2025"
+      text: >-
+        (With Minjung Noh) “Introduction to Catastrophe, Recovery, and Asian/Asian Diasporic Religion and Theology.” <i>Journal of Ecumenical Studies</i>, vol. 60, no. 4 (2025): 493–98. <https://doi.org/10.1353/ecu.2025.a977896>
+    - year: "2025"
+      selected: true
+      text: >-
+        “Biblical Aramaic Gentilics Reconsidered: Nonethnic Labels, Relational Adjectives, and the Mechanisms of Classification.” <i>Aramaic Studies</i>, vol. 23, no. 1 (2025): 1–21. <https://doi.org/10.1163/17455227-bja10057>
+    - year: "2025"
+      text: >-
+        “Literary Historiography as a Method for State-Building: Competing Traditions and Trans-historical Memories of Saul and David’s Kingship.” Pages 121–38. Edited by Jaeyoung Jeon, JiSeong James Kwon and Daewook Kim. <i>King, State, Empire in the Hebrew Bible: Postcolonial Perspectives and Contemporary Relevance in Korea</i>. Glocal Perspectives in Biblical Studies 1. Berlin: De Gruyter, 2025. <https://doi.org/10.1515/9783111707341-007>
+    - year: "2025"
+      text: >-
+        “The Problems of Sons of Gods, Daughters of Humans, and the Nephilim in Genesis 6:1–4: A Reassessment.” <i>Religions</i> 16(8), 972. <https://doi.org/10.3390/rel16080972>
+    - year: "2024"
+      text: >-
+        “Otherness in the Hebrew Bible.” Edited by Christopher Matthews. <i>Oxford Bibliographies in Biblical Studies</i>. New York: Oxford University Press, May 23, 2024. <https://doi.org/10.1093/obo/9780195393361-0332>
+    - year: "2023"
+      selected: true
+      text: >-
+        “Saul’s Israel, the ‘Hebrews,’ and Identity Politics in 1 Samuel 13–14.” <i>Journal of Biblical Literature</i>, vol. 142, no. 4 (2023): 589–608. <https://doi.org/10.15699/jbl.1424.2023.3>
+    - year: "2023"
+      text: >-
+        “The Circulation of the Storm-God’s Struggle with the Death-God Motif in Ugarit and Babylonia.” <i>Semitica</i>, vol. 65 (2023): 5–31. <https://doi.org/10.2143/SE.65.0.3293109>
+    - year: "2023"
+      text: >-
+        “‘Nobody’ as an Official Identity: Biblical Gentilics, the Life of ‘FNU,’ and Asian America.” <i>Journal of Asian American Theological Forum</i>, vol. 10, no. 1–2 (2023): 11–15.
+    - year: "2022"
+      text: >-
+        “The ‘Energic’ -n of the Non-Prefix Conjugation in Ugaritic: A New Proposal.” <i>Semitica</i>, vol. 64 (2022): 5–20. <https://doi.org/10.2143/SE.64.0.3291265>
+
+- heading: "IV. Book Reviews"
+  items:
+    - year: "2024"
+      text: >-
+        Review of <i>Race and Biblical Studies: Antiracism Pedagogy for the Classroom</i>, eds. Tat-siong Benny Liew and Shelly Matthews. <i>Review of Biblical Literature</i>, vol. 26 (2024): 558–61. <https://doi.org/10.2307/jj.31106784.160> (published online in September 2023)
+    - year: "2023"
+      text: >-
+        (Solicited) Review of <i>Reading Biblical Texts Together: Pursuing Minoritized Biblical Criticism</i>, eds. Tat-siong Benny Liew and Fernando F. Segovia. <i>Catholic Biblical Quarterly</i>, vol. 85, no. 4 (2023): 809–12. <https://doi.org/10.1353/cbq.2023.a908847>
+    - year: "2022"
+      text: >-
+        <a href="https://www.ancientjewreview.com/read/2022/1/31/book-note-the-finger-of-the-scribe-how-scribes-learned-to-write-the-bible">Review of <i>The Finger of the Scribe: How Scribes Learned to Write the Bible</i>, by William M. Schniedewind</a>, <i>Ancient Jew Review</i> (January 2022).
+    - year: "2020"
+      text: >-
+        (Solicited) Review of <i>Behind the Scenes of the Old Testament: Cultural, Social, and Historical Contexts</i>, eds. Jonathan S. Greer, John W. Hilber, and John H. Walton. <i>Catholic Biblical Quarterly</i>, vol. 82, no. 1 (2020): 152–55. <https://doi.org/10.1353/cbq.2020.0035>
+
+- heading: "V. Other Essays"
+  items:
+    - year: "2026"
+      text: >-
+        <a href="https://contendingmodernities.nd.edu/global-currents/after-the-spectacle/">“After the Spectacle: Reflections on Magnifica Humanitas and Values We May Notice Too Late.”</a> <i>Contending Modernities</i> (Series: Responding to Magnifica Humanitas), November 18, 2026.
+    - year: "2025"
+      text: >-
+        <a href="https://contendingmodernities.nd.edu/decoloniality/influencer-in-eden/">“The Influencer in Eden: De/coloniality of the AI Data Paradigm and the Counter-exegesis of Human Life.”</a> <i>Contending Modernities</i>, November 18, 2025.
+    - year: "2022"
+      text: >-
+        “Debates about Migration Have Never been Simple—Just Look at the Hebrew Bible.” <i>The Conversation</i>, September 15, 2022. <https://doi.org/10.64628/AAI.cw6v944fc>
+      also:
+        - >-
+          Republished in <a href="https://religionnews.com/2022/09/26/debates-about-migration-have-never-been-simple-just-look-at-the-hebrew-bible/"><i>Religion News Service</i></a>, September 26, 2022.

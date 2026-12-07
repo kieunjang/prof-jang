@@ -1,0 +1,59 @@
+/* ==========================================================================
+    ACADEMIC THEME (single mode: the dark block repeats the light colours) - LIGHT VERSION
+    ========================================================================== */
+/* Fonts for the whole template: Source Serif 4 for text, EB Garamond for titles */
+$sans-serif                 : "Source Serif 4", Georgia, "Times New Roman", serif;
+$sans-serif-narrow          : $sans-serif;
+$serif                      : "EB Garamond", Garamond, "Times New Roman", serif;  /* titles */
+$global-font-family         : $sans-serif;
+$header-font-family         : $serif;
+
+/* Color codes used for the theme */
+$primary-color              : #b0280b;
+$gray                       : #7a8288;
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : mix(#fff, $gray, 50%);
+$lighter-gray               : mix(#fff, $gray, 90%);
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #2f7f93;
+$notice-color               : #7a8288;
+$success-color              : #62c462;
+$warning-color              : #f89406;
+
+/* Other basic settings for the template */
+$border-radius              : 4px;
+$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* Default light theme for the site */
+:root {
+    --global-base-color                 : #b0280b;
+    --global-bg-color                   : #eeefc0;
+    --global-footer-bg-color            : #b0280b;
+    --global-border-color               : #d4d49a;
+    --global-dark-border-color          : #1d1d1b;
+    --global-code-background-color      : #f6f6dc;
+    --global-code-text-color            : #1d1d1b;
+    --global-fig-caption-color          : #4a4a40;
+    --global-link-color                 : #b0280b;
+    --global-link-color-hover           : #7a1a05;
+    --global-link-color-visited         : #b0280b;  
+    --global-masthead-link-color        : #1d1d1b;
+    --global-masthead-link-color-hover  : #b0280b;    
+    --global-text-color                 : #1d1d1b;
+    --global-text-color-light           : #4a4a40;
+    --global-thead-color                : #e4e5ac;
+    --a-card                            : #f6f6dc;
+    --a-accent                          : #b0280b;
+    --a-accent-soft                     : #f3d9cf;
+    --a-cream                           : #f6f6dc;
+}
+
